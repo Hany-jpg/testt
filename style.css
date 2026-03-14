@@ -1,0 +1,468 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background-color: black;
+}
+.container{
+    background-color: white;
+    width: 95%;
+    margin: auto;
+}
+
+  @keyframes tr {
+        0%{
+            background-color: rgb(202, 202, 10);
+        }
+        50%{
+            background-color: blueviolet;
+        }
+        100%{
+            background-color: blue;
+        }
+    }
+    @keyframes tw{
+        0%{
+            color: rgb(255, 255, 255);
+        }
+        50%{
+            color: rgb(175, 156, 194);
+        }
+        100%{
+            color: white(223, 117, 158);
+        }
+    }
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 24px;
+    background-color: rgb(167, 168, 168);
+}
+.nav .nav-img{
+    width: 110px;
+    margin-left: 40px;
+    
+}
+.nav-list ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin-right: 10px;
+}
+.nav-list ul li{
+    margin-right: 40px;
+}
+.nav-list ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 17px;
+     transition: all .3s; 
+   
+}
+.nav-list ul li a:hover{
+    color: blueviolet;
+}
+.nav-list ul li a.active{
+    color: rgb(44, 78, 230);  
+}
+.hero{
+    background:linear-gradient(to right,rgb(83, 82, 82,.2)) , url(images/back.jpg);
+    background-size: 100% 70vh;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;}
+    .hero h1{
+        color: white;
+        font-size: 40px;
+        margin-bottom: 6px;
+    }
+    .hero h5{
+        font-size: 20px;
+        color: white;
+        font-weight: 10;
+        margin-bottom: 50px;
+    }
+    .hero h5 span{
+        color: blue;
+    }
+    .hero button{
+        background-color: rgb(230, 236, 236);
+        border-radius: 18px;
+        padding: 10px 20px;
+        border: none;
+        transition: all .5s;
+        animation-name: tr;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+        cursor: pointer;
+        color: white;
+    }
+    
+    .section1{
+        display: grid;
+        grid-template-columns: repeat(3,25%);
+        gap: 40px;
+        margin-top: 50px;
+        padding: 10px 0px;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 50px;
+    }
+    .incs h1{
+        color: rgb(61, 61, 202);
+        margin-bottom: 15px;
+    }
+    .incs p{
+   width: 90%;
+    }
+    .true-i{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+    .true-i h5{
+        color: rgb(139, 139, 139);
+        font-size: 13px;
+    }
+    .true-i i{
+        color: rgb(14, 14, 161);
+        font-size: 15px;
+        font-weight: bolder;
+    }
+    .section2{
+        padding: 10px 20px;
+    }
+    .section2 .a{
+        text-align: center;
+
+    }
+    .a h1{
+        margin-bottom: 10px;
+        font-size: 50px;
+    }
+    .a p{
+        width: 60%;
+        margin: auto;
+        margin-bottom: 50PX;
+    }
+    .section2 .section-img{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px 30px;
+      
+    }
+    .section2 .section-img img{
+        width: 100%;
+        transition: all 1s;
+    }
+    .section2 .section-img img:hover{
+        transform: matrix(1.2,0,0,1.2,12, 10);    
+    }
+    .section3{
+        background-color: rgb(20, 20, 20);
+        width: 95%;
+        margin: auto;
+        display: flex;
+        gap: 40px;
+        padding: 15px;
+        margin-top: 30px;
+    }
+    .section3 .img3 img{
+        width: 100%;
+    }
+    .section3 .str{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        padding: 10px;
+        gap: 25px 40px;
+    }
+    .startegy i , .startegy span,.startegy p,.startegy h5{
+        color: aliceblue;
+    }
+     .section3 .str .startegy span{
+        font-size: 20px;
+    }
+    .startegy p{
+        margin-top: 10px;
+        margin-bottom: 15px;
+        width: 60%;
+        color: rgb(87, 87, 88);
+    }
+    .startegy i{
+        font-size: 20px;
+        animation-name: tw;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+    }
+    .section4{
+        text-align: center;
+        margin-top: 60px;
+    }
+    .section4 p{
+        color: rgb(148, 149, 150);
+        width: 50%;
+        margin: auto;
+        margin-top: 20px;
+        margin-bottom: 40px;
+        font-size: 20px;
+    }
+    .section4 h1{
+        font-size: 40px;
+    }
+    .test img{
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        vertical-align: middle;
+        margin-right: 10px;
+    }
+    .test span{
+        font-size: 15px;
+        color: rgb(135, 138, 138);
+    }
+    .section5{
+        margin-top: 70px;
+         padding: 10px 20px;
+    }
+    .section5 h1{
+        text-align: center;
+        font-size: 40px;
+        margin-bottom: 50px;
+       
+    }
+    .service{
+        display: grid;
+        grid-template-columns: repeat(3,30%);
+        gap: 60PX 10px ;
+        justify-content: center;
+        margin-left: 20PX;
+       
+    }
+    .srv1{
+        display: flex;
+        gap: 12px;
+       align-items: flex-start;
+    }
+    .srv1 i{
+        color: rgb(37, 37, 211);
+        margin-top: 3px;
+        font-size: 22px;
+    }
+    .srv1 h5{
+        font-size: 14px;
+    }
+    .srv1 p{
+        width: 95%;
+        margin-top: 8px;
+        color: rgb(169, 169, 170);
+    }
+    .srv1 h6{
+        color: rgb(76, 76, 211);
+        font-size: 12px;
+        margin-top: 20PX;
+    }
+    
+    .section6{
+        margin-top: 70px;
+        padding: 15px;
+        display: flex;
+        gap: 10px;
+        width: 85%;
+        margin: auto;
+        margin-top: 70px;
+        align-items: flex-start;
+    }
+    .about-img{
+        margin-top: 10px;
+    }
+    .about-img img{
+        width: 100%;
+    }
+    .section6 h1{
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+    
+    .about1 p{
+        color: rgb(95, 95, 95);
+        width: 90%;
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+    .about2{
+        display: flex;
+        margin-top: 30px;
+    }
+    .about2 i{
+        color: rgb(37, 37, 221);
+        margin-bottom: 10px;
+        font-size: 25px;
+    }
+    .about2 h6{
+        color: rgb(48, 48, 173);
+        font-size: 12px;
+    }
+
+    .our-team{
+         margin-top: 70px;
+    }
+    .our-team h1{
+        text-align: center;
+        font-size: 40px;
+        margin-bottom: 50px;
+       
+    }
+  .section7{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: center;
+    margin-bottom: 90px;
+    align-items: center;
+
+  }
+  .section7 .team{
+    text-align: center;
+  }
+  .team img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+  }
+  .team p{
+    width: 80%;
+    margin: auto;
+  }
+  .team h5{
+    color: rgb(117, 121, 121);
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+.team p{
+    color: rgb(117, 121, 121) ;
+    margin-bottom: 20px;
+}
+.team i{
+    margin-left: 10px;
+    color:  rgb(117, 121, 121);
+}
+.contact{
+    background-color: rgb(218, 201, 235);
+    padding: 20px;
+}
+.contact h1{
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    font-size: 40px;
+}
+.contact-form{
+    background-color: white;
+    width: 40%;
+    margin: auto;
+    padding: 30px 15px;
+    margin-bottom: 30px;
+}
+.contact-form h3{
+    margin-bottom: 20px;
+}
+.ff{
+    display: flex;
+}
+.ff div{
+    width: 100%;
+}
+.ff input{
+    padding: 5px 10px;
+     border-radius: 12px;
+    border: 1px solid rgb(152, 155, 155);  
+}
+.contact-form .form input{
+    width: 95%;
+    padding: 5px 10px;
+    border-radius: 12px;
+    border: 1px solid rgb(152, 155, 155);
+}
+.contact-form h5{
+    margin-bottom: 6px;
+    margin-top: 10px;
+}
+.area textarea{
+    width: 95%;
+    height: 100px;
+    border-radius: 15px;
+    padding: 5px 15px;
+    border: 1px solid rgb(152, 155, 155);
+}
+.btn{
+    margin-top: 20px;
+    text-align: center;
+        
+}
+
+.contact .contact-form button{
+     border-radius: 18px;
+        padding: 10px 20px;
+        border: none;
+        transition: all .5s;
+        animation-name: tr;
+        animation-duration: 4s;
+        animation-iteration-count: infinite;
+        color: white;
+        cursor: pointer;      
+}
+footer{
+    background-color: rgb(59, 58, 58);
+    overflow: hidden;
+}
+footer .foot{
+   width: 90%;
+margin: auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+   justify-content: space-around;
+   gap: 80px;
+   margin-top: 50px;
+   margin-bottom: 30px;
+   background-color: rgb(59, 58, 58);
+}
+.foot p ,h5, i{
+  color: rgb(150, 149, 149);
+}
+.foot h3{
+    color: white;
+    font-size:15px ;
+    margin-bottom: 20px;
+}
+.foot h5{
+    margin-bottom: 10px;
+}
+.foot i{
+margin-right: 8px;
+}
+.foot input{
+    background-color: white;
+    padding: 7px 10px;
+    border-radius: 14px;
+    width: 95%;
+    border: 1px solid rgb(172, 170, 170);
+}
+.foot button{
+   padding: 7px 18px;
+   border-radius: 15px;
+   border: none;
+     animation-name: tr;
+        animation-duration: 4s;
+        animation-iteration-count: infinite;
+        color: white;
+        cursor: pointer;      
+}
